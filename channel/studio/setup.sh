@@ -3,7 +3,7 @@
 # Собирает студию в одной папке и скачивает голос, распознавание, шрифт и three.js (около 400 МБ).
 set -e
 H=$(cd "$(dirname "$0")" && pwd); E=$(cd "$2" && pwd); mkdir -p "$1"; cd "$1"
-cp "$H"/{kit.js,stage.js,film.html,cap.js,say.py,voice.py,asr.sh,make.sh} .; cp "$E"/{film.js,lines.txt,tl.json,mix.py} .
+cp "$H"/*.{js,py,sh,html} .; cp "$E"/{film.js,lines.txt,tl.json,mix.py} .
 get(){ [ -s "$1" ] || { curl -fsSL -o "$1.part" "$2" && mv "$1.part" "$1"; }; }
 V=https://github.com/Gandalf-Rus/reader-voices/releases/download/voices-ru-v1
 G=https://github.com/k2-fsa/sherpa-onnx/releases/download
