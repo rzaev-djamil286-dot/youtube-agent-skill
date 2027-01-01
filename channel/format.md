@@ -23,10 +23,7 @@
 **Гоша:** виниловая игрушка, рыжие кудри, круглые зелёные очки, горчичный комбинезон, футболка в бело-красную полоску. Упрямый, не сдаётся.
 **Мир:** гараж-мастерская, терракота и сливочный цвет, тёплая лампа.
 
-Промпт листа персонажа:
-```
-Stylized 3D vinyl toy character sheet, plain light background, soft studio light. Gosha: stocky cheerful young man, curly ginger hair, round green glasses, freckles, mustard-yellow dungarees over a white and red striped t-shirt, brown work boots, mitten-like simple hands. Matte painted-vinyl texture, chunky rounded shapes. Front, three-quarter and back full-body views plus one stubborn-face close-up. Same design in every view. No text.
-```
+Гоша собран в коде ([studio/kit.js](studio/kit.js)), поэтому в каждом кадре и выпуске он одинаковый.
 
 ## Скелет каждого выпуска
 1. Готовая вещь или странность в первом кадре.
@@ -37,7 +34,7 @@ Stylized 3D vinyl toy character sheet, plain light background, soft studio light
 
 ## Производство
 1. Сценарий → `/yt-script`, название → `/yt-package`. `hookscore.py` понимает только английский: русскому хуку он всегда ставит почти ноль, поэтому оцениваем дословный перевод.
-2. Озвучка целиком, потом видео под её длину.
-3. Видео блоками по 15 с, внутри блока 6 кадров. Лист Гоши идёт референсом в каждый блок.
-4. Монтаж: вырезать паузы, ускорить медленные кадры, субтитры, звуки, музыка.
-5. Проверить: Гоша одинаковый, руки целые, нет кривых надписей. Загружаешь ты.
+2. Озвучка целиком, потом кадры под её слова.
+3. Кадры, звуки и музыка пишутся кодом: [studio/README.md](studio/README.md). Платных генераторов нет.
+4. Проверить лист кадров глазами: руки, обрезанные надписи, опасные действия без перчаток и очков.
+5. Загружаешь ты.
